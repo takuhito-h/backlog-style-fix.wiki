@@ -19,8 +19,7 @@ Backlogの文字は全体的に小さすぎる。なぜあんなに小さいの�
 
 ## wikiを見やすくした
 wikiが見づらすぎて、情報を伝達する手段として成り立っていない。  
-wikiは情報を伝達するものなのに、デザインが情報を伝えるものとして作られていない。狂気の沙汰だ。  
-なので、[githubのスタイル](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)を参考にして調整しました。   
+wikiは情報を伝達するものなのに、デザインが情報を伝えるものとして作られていない。狂気の沙汰だ。なので、[githubのスタイル](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)を参考にして調整しました。  
 良いものはパクれ。それが短期的にパフォーマンスを出す最善の方法だと思う。  
 話ずれるけど、githubのtableがスクロールできるのいいね。
 
